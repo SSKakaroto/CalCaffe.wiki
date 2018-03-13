@@ -1,0 +1,2 @@
+Welcome to the CalCaffe wiki!
+COMENTADO, ADICIONAR O CARROUSEU, E O MENU SUPERIOR.
